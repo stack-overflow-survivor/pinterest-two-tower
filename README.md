@@ -1,15 +1,3 @@
----
-title: Pinterest Two-Tower Retrieval
-emoji: 📌
-colorFrom: red
-colorTo: pink
-sdk: docker
-app_port: 7860
-pinned: true
-license: mit
-short_description: Two-Tower retrieval system for Pinterest-style personalization
----
-
 # Pinterest Two Tower Retrieval System
 
 Trains a two tower retrieval model on synthetic pin data and serves nearest neighbor search with FAISS.
